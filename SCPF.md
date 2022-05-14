@@ -1,1 +1,0 @@
-This site contains all public documentation for Jorden's SCPF
